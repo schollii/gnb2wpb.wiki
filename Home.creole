@@ -41,3 +41,8 @@ gnb2wp.py -o wordpress_import.xml
   * For your own peace of mind, you should probably create a temporary blog (easily done if your blog is on WordPress.com, probably also easy for self-hosted), and import there first, just to see that the HTML imported from your Google Notebook entries hasn't screwed anything up. You can then either directly import into the real blog, or (probably better) export from the temporary blog into the real blog. 
   * Verify that your blog has increased its number of posts by same number as output in the command shell when script ends. For instance the script will output `Created 95 new posts in ...` if 95 notebook entries were found.
   * Each entry will have a tag as per your config file. View each post that has that tag to verify it is ok and edit as necessary
+
+= Installation Instructions =
+
+  # Install [http://tidy.sf.net HTML Tidy] command line util for your platform. For Windows there is an [http://prdownloads.sourceforge.net/int64/tidy-060405-setup.exe?download installer], or a [http://prdownloads.sourceforge.net/int64/tidy-060405-exe.zip?download zip file] which contains `tidy.exe` (put it anywhere that is covered by your PATH environment variable, or in the folder in which you will put all your Google notebooks -- this applies to any platform).
+  # Install [http://python.org/download/ Python], version 2.4 or later (but not 3.0).
